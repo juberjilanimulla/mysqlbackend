@@ -1,0 +1,21 @@
+{
+  "name": "mysqlbackend",
+  "version": "1.0.0",
+  "description": "mysqlbackend",
+  "main": "index.js",
+  "type":"modules",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juberjilanimulla/mysqlbackend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/juberjilanimulla/mysqlbackend/issues"
+  },
+  "homepage": "https://github.com/juberjilanimulla/mysqlbackend#readme"
+}
